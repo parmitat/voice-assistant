@@ -1,0 +1,189 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource-variable/jetbrains-mono";
+@import "@fontsource-variable/manrope";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: 'Manrope Variable', sans-serif;
+    --font-sans: 'IBM Plex Sans', sans-serif;
+    --font-mono: 'JetBrains Mono Variable', monospace;
+    --color-sev-critical: var(--sev-critical);
+    --color-sev-high: var(--sev-high);
+    --color-sev-medium: var(--sev-medium);
+    --color-sev-low: var(--sev-low);
+    --color-ok: var(--ok);
+    --color-evidence: var(--evidence);
+    --color-evidence-foreground: var(--evidence-foreground);
+    --color-panel: var(--panel);
+    --color-elevated: var(--elevated);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Light theme */
+:root {
+    --background: #F8FAFC;
+    --foreground: #0F172A;
+    --panel: #FFFFFF;
+    --elevated: #F1F5F9;
+    --card: #FFFFFF;
+    --card-foreground: #0F172A;
+    --popover: #FFFFFF;
+    --popover-foreground: #0F172A;
+    --primary: #0284C7;
+    --primary-foreground: #FFFFFF;
+    --secondary: #F1F5F9;
+    --secondary-foreground: #0F172A;
+    --muted: #F1F5F9;
+    --muted-foreground: #475569;
+    --accent: #E0F2FE;
+    --accent-foreground: #075985;
+    --destructive: #DC2626;
+    --border: #E2E8F0;
+    --input: #CBD5E1;
+    --ring: #0284C7;
+    --sev-critical: #B91C1C;
+    --sev-high: #C2410C;
+    --sev-medium: #A16207;
+    --sev-low: #1D4ED8;
+    --ok: #047857;
+    --evidence: #FEE2E2;
+    --evidence-foreground: #7F1D1D;
+    --chart-1: #0284C7;
+    --chart-2: #059669;
+    --chart-3: #D97706;
+    --chart-4: #DC2626;
+    --chart-5: #7C3AED;
+    --radius: 0.5rem;
+    --sidebar: #FFFFFF;
+    --sidebar-foreground: #0F172A;
+    --sidebar-primary: #0284C7;
+    --sidebar-primary-foreground: #FFFFFF;
+    --sidebar-accent: #F1F5F9;
+    --sidebar-accent-foreground: #0F172A;
+    --sidebar-border: #E2E8F0;
+    --sidebar-ring: #0284C7;
+}
+
+/* Dark theme (default) */
+.dark {
+    --background: #0B0F17;
+    --foreground: #F1F5F9;
+    --panel: #111827;
+    --elevated: #1A2234;
+    --card: #111827;
+    --card-foreground: #F8FAFC;
+    --popover: #1A2234;
+    --popover-foreground: #F8FAFC;
+    --primary: #38BDF8;
+    --primary-foreground: #0B0F17;
+    --secondary: #1E293B;
+    --secondary-foreground: #F1F5F9;
+    --muted: #1E293B;
+    --muted-foreground: #94A3B8;
+    --accent: #0C2A3F;
+    --accent-foreground: #7DD3FC;
+    --destructive: #F87171;
+    --border: #1E293B;
+    --input: #334155;
+    --ring: #38BDF8;
+    --sev-critical: #F87171;
+    --sev-high: #FB923C;
+    --sev-medium: #FBBF24;
+    --sev-low: #60A5FA;
+    --ok: #34D399;
+    --evidence: #7F1D1D;
+    --evidence-foreground: #FEF2F2;
+    --chart-1: #38BDF8;
+    --chart-2: #34D399;
+    --chart-3: #FBBF24;
+    --chart-4: #F87171;
+    --chart-5: #A78BFA;
+    --sidebar: #080C14;
+    --sidebar-foreground: #E2E8F0;
+    --sidebar-primary: #38BDF8;
+    --sidebar-primary-foreground: #0B0F17;
+    --sidebar-accent: #111827;
+    --sidebar-accent-foreground: #F8FAFC;
+    --sidebar-border: #1E293B;
+    --sidebar-ring: #38BDF8;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* Live-metric flash after a data update (400ms, per guidelines) */
+@keyframes metric-flash {
+  0% { background-color: color-mix(in oklab, var(--primary) 18%, transparent); }
+  100% { background-color: transparent; }
+}
+.animate-metric-flash { animation: metric-flash 400ms ease-out; }
+
+/* Scan line used on the "running" state of long engine executions */
+@keyframes scan-progress {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(400%); }
+}
+.animate-scan { animation: scan-progress 1.4s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

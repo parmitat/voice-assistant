@@ -1,0 +1,37 @@
+# SentinelTrace — fully pinned dependency LOCK (Python 3.11, transitive closure).
+# Generated: fresh venv + pip install of top-level pins, then pip freeze. Install with:
+#   pip install --no-deps -r requirements.txt && pip check
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+certifi==2026.11.20
+click==8.5.1
+dnspython==2.9.2
+fastapi==0.141.1
+flake8==7.5.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.29.0
+idna==3.20
+iniconfig==2.3.1
+mccabe==0.7.0
+mongomock==4.3.0
+mongomock-motor==0.0.35
+motor==3.7.1
+packaging==26.4
+pluggy==1.7.0
+pycodestyle==2.15.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+pyflakes==4.1.0
+Pygments==2.21.0
+pymongo==4.18.2
+pytest==9.2.0
+pytest-asyncio==1.5.0
+python-dotenv==1.2.4
+pytz==2026.6
+sentinels==1.1.1
+starlette==1.10.0
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+uvicorn==0.52.1

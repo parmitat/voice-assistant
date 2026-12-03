@@ -1,0 +1,121 @@
+{
+  "started_at": "2026-12-03T10:15:18.491061+00:00",
+  "duration_ms": 206991.6,
+  "params": {
+    "n": 100000,
+    "seed": 42,
+    "batch_sizes": [
+      1000,
+      5000
+    ],
+    "concurrency_levels": [
+      16
+    ],
+    "modes": [
+      "sequential",
+      "concurrent",
+      "multiprocess"
+    ],
+    "length_profile": "medium"
+  },
+  "configurations": [
+    {
+      "mode": "sequential",
+      "batch_size": 1000,
+      "concurrency": 1,
+      "total": 100000,
+      "completed": 100000,
+      "failed": 0,
+      "wall_ms": 34608.9,
+      "throughput_cps": 2889.4,
+      "avg_ms": 0.315,
+      "p50_ms": 0.308,
+      "p95_ms": 0.347,
+      "p99_ms": 0.397
+    },
+    {
+      "mode": "sequential",
+      "batch_size": 5000,
+      "concurrency": 1,
+      "total": 100000,
+      "completed": 100000,
+      "failed": 0,
+      "wall_ms": 34739.5,
+      "throughput_cps": 2878.6,
+      "avg_ms": 0.311,
+      "p50_ms": 0.307,
+      "p95_ms": 0.346,
+      "p99_ms": 0.396
+    },
+    {
+      "mode": "concurrent",
+      "batch_size": 1000,
+      "concurrency": 16,
+      "total": 100000,
+      "completed": 100000,
+      "failed": 0,
+      "wall_ms": 43938.7,
+      "throughput_cps": 2275.9,
+      "avg_ms": 0.338,
+      "p50_ms": 0.325,
+      "p95_ms": 0.394,
+      "p99_ms": 0.445
+    },
+    {
+      "mode": "concurrent",
+      "batch_size": 5000,
+      "concurrency": 16,
+      "total": 100000,
+      "completed": 100000,
+      "failed": 0,
+      "wall_ms": 44217.3,
+      "throughput_cps": 2261.6,
+      "avg_ms": 0.339,
+      "p50_ms": 0.325,
+      "p95_ms": 0.395,
+      "p99_ms": 0.446
+    },
+    {
+      "mode": "multiprocess",
+      "batch_size": 1000,
+      "concurrency": 16,
+      "total": 100000,
+      "completed": 100000,
+      "failed": 0,
+      "wall_ms": 23612.8,
+      "throughput_cps": 4235.0,
+      "avg_ms": 1.987,
+      "p50_ms": 0.313,
+      "p95_ms": 0.427,
+      "p99_ms": 84.334
+    },
+    {
+      "mode": "multiprocess",
+      "batch_size": 5000,
+      "concurrency": 16,
+      "total": 100000,
+      "completed": 100000,
+      "failed": 0,
+      "wall_ms": 24325.0,
+      "throughput_cps": 4111.0,
+      "avg_ms": 2.135,
+      "p50_ms": 0.315,
+      "p95_ms": 0.437,
+      "p99_ms": 87.742
+    }
+  ],
+  "detection": {
+    "tp": 60007,
+    "fp": 0,
+    "fn": 0,
+    "tn": 939993,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0
+  },
+  "policy_set_hash": "e86fbca240123c53",
+  "registry_version": "2025.1",
+  "engine_version": "1.0.0",
+  "note": "Measured on the local deterministic engine over seeded synthetic data. Latency percentiles are per-call engine timings; throughput is local processing throughput and EXCLUDES database persistence \u2014 end-to-end persistence throughput is lower. Scores are heuristic, not calibrated probabilities."
+}
